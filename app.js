@@ -53,6 +53,12 @@ app.post("/create", (req, res) => {
   posts.push(post);
   res.redirect("/");
 });
+
+// clearign posts on web browser once created
+app.get("/clear", (req, res) => {
+  posts = [];
+  res.redirect("/");
+});
 app.listen(port, () => {
   console.log("server is running at port " + port);
 });
