@@ -1,0 +1,13 @@
+<%- include('partials/header'); %>
+<div class="home-container">
+
+
+
+<h1>Home</h1>
+<p><%= TitleContent %></p>
+<% posts.forEach(post => { %>
+   <h2><%= post.postTitle %></h2>
+   <p class="postBody"><%=post.postBody %></p>
+<% }) %>
+</div>
+<%- include('partials/footer'); %>

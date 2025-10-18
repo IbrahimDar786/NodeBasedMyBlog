@@ -1,0 +1,463 @@
+/* ---------- GLOBAL STYLES ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- NAVBAR ---------- */
+nav.navbar {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: white;
+  padding: 1rem 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+nav .container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-header .navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+/* ---------- NAV LINKS ---------- */
+.navbar-nav {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar-nav li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+.navbar-nav li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: #fff;
+  transition: 0.3s ease-in-out;
+}
+
+.navbar-nav li a:hover::after {
+  width: 100%;
+}
+/* ---------- Greeting Tag ---------- */
+.greeting {
+  text-align: center; /* center text horizontally */
+  color: black; /* text color */
+  padding: 20px; /* some spacing around text */
+  position: relative; /* for layering if needed */
+  max-width: 800px; /* limit width on large screens */
+  margin: 0 auto; /* center div horizontally */
+}
+
+.greeting h1 {
+  font-size: 48px; /* large heading */
+  margin-bottom: 15px; /* space below heading */
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.greeting p {
+  font-size: 24px; /* subtitle or description */
+  line-height: 1.5;
+  margin-top: 0;
+  opacity: 0.9; /* slightly transparent text */
+}
+
+.main-body {
+  flex: 1;
+}
+
+/* ---------- section Hero ---------- */
+
+/* Apply background image and style container */
+.home-container {
+background-image: url('https://images.unsplash.com/photo-1557682250-9390d5ef3b2a?auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  padding: 40px;
+  color: black; /* default text color */
+  font-family: Arial, sans-serif;
+   height: 100vh;
+}
+
+/* Style the main heading */
+.home-container h1 {
+  text-align: center;
+  font-size: 48px;
+  /* margin-bottom: 20px; */
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.6);
+ 
+}
+
+/* Style the paragraph under heading */
+.home-container p {
+  text-align: center;
+  font-size: 20px;
+  /* margin-bottom: 40px; */
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+/* Style each blog post */
+.home-container h2 {
+  font-size: 28px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.home-container .postBody {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.7
+  ); /* subtle white overlay for readability */
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .navbar-nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .navbar-header .navbar-brand {
+    font-size: 1.4rem;
+  }
+
+  section h1 {
+    font-size: 2.2rem;
+  }
+
+  section p {
+    font-size: 1rem;
+  }
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background: linear-gradient(135deg, #06b6d4, #3b82f6);
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+  position: relative;
+}
+
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+footer:hover {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  transition: all 0.4s ease-in-out;
+}
+
+footer span,
+footer i {
+  color: #ff6363;
+  font-size: 1.2rem;
+  margin: 0 4px;
+}
+
+@media (max-width: 768px) {
+  footer {
+    font-size: 0.9rem;
+    padding: 1rem;
+  }
+}
+
+/* ---------- ABOUT SECTION ---------- */
+.about {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 2rem 1.5rem;
+  background: #f0f4f8; /* subtle card-like background */
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.about h1 {
+  text-align: center;
+  font-size: 3rem;
+  color: #3b82f6; /* matches navbar gradient theme */
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.about p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #444;
+  text-align: justify;
+  padding: 0 0.5rem;
+  border-left: 5px solid #3b82f6; /* accent border */
+  padding-left: 1rem;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.4); /* subtle contrast inside the section */
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .about {
+    margin: 2rem 1rem;
+    padding: 1.5rem 1rem;
+  }
+
+  .about h1 {
+    font-size: 2.2rem;
+  }
+
+  .about p {
+    font-size: 1rem;
+  }
+}
+
+/* ---------------------Contact Section----------------------- */
+
+/* General Section Styling */
+.contact {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.contact h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 28px;
+}
+
+/* Labels */
+.contact label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Inputs and Textarea */
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  
+}
+#message{
+  height: 300px;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+/* Button */
+.contact button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact button:hover {
+  background-color: #0056b3;
+}
+
+/*---------------------------->  CREATE BLOG SECTION   Form Container<  ------------------------------------ */
+
+/* Create Blog Section */
+section.Create {
+  max-width: 800px; /* limit the width */
+  margin: 50px auto; /* center section */
+  padding: 30px 40px;
+  background-color: #f4f4f4; /* light gray background */
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Section Heading */
+section.Create h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Labels */
+section.Create label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Inputs and Textarea */
+section.Create input,
+section.Create textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Focus effect */
+section.Create input:focus,
+section.Create textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+/* Textarea specific */
+section.Create textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+/* Submit Button */
+section.Create button {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  background-color: #007bff;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+section.Create button:hover {
+  background-color: #0056b3;
+}
+
+
+
+/* ------------------> creata blog<------------------------------ */
+form {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px 25px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  background-color: #fff;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.publish {
+  display: block;
+  width: 100%;
+  padding: 10px 0;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.publish:hover {
+  background-color: #0056b3;
+}
